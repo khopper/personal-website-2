@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title>Experiments</title>
+  <circle cx="47" cy="67" r="35" fill="#f0dd5d" opacity=".95"/>
+  <path d="M39 18h21M45 18v29L22 91c-3 6 1 12 8 12h45c7 0 11-7 8-12L60 47V18" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 78h35M45 57h15M79 31h18M85 31v22l15 37c2 6-2 11-8 11H70" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="71" r="3" fill="#111"/><circle cx="59" cy="86" r="3" fill="#111"/><circle cx="88" cy="82" r="3" fill="#111"/>
+</svg>

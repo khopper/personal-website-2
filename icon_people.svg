@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title>People</title>
+  <circle cx="62" cy="65" r="36" fill="#f0dd5d" opacity=".95"/>
+  <path d="M60 47c8 0 14-6 14-14s-6-14-14-14-14 6-14 14 6 14 14 14Zm-27 53V79c0-13 11-23 27-23s27 10 27 23v21" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 52c-6 0-11-5-11-11s5-11 11-11m58 22c6 0 11-5 11-11s-5-11-11-11M17 96V81c0-10 7-18 18-20m68 35V81c0-10-7-18-18-20" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

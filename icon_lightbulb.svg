@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title>Lightbulb</title>
+  <circle cx="49" cy="64" r="36" fill="#f0dd5d" opacity=".95"/>
+  <path d="M61 22c-20 0-34 14-34 32 0 13 7 22 17 29v10h34V83c10-7 17-16 17-29 0-18-14-32-34-32Z" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M47 94h28M50 104h22M55 52l8 12 10-20M61 9v8M30 22l6 6M92 22l-6 6M17 55h9M96 55h9" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-labelledby="title">
+  <title>Compass illustration</title>
+  <path d="M72 177c51-27 129-34 217-28 8 1 12 11 5 16-57 41-133 54-228 40-15-2-18-20 6-28Z" fill="#f0dd5d" opacity=".95"/>
+  <path d="M98 172c32-12 86-18 171-14M118 195c38 5 87-1 151-19" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+  <circle cx="180" cy="128" r="72" fill="#f7f4ee" stroke="#111" stroke-width="6"/>
+  <circle cx="180" cy="128" r="58" fill="none" stroke="#111" stroke-width="3"/>
+  <path d="M180 70v12M180 174v12M122 128h12M226 128h12M139 87l8 8M213 161l8 8M221 87l-8 8M147 161l-8 8" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+  <path d="M194 114 233 75l-25 52-42 43 24-53Z" fill="#f0dd5d" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M166 142 127 181l25-52 42-43-24 53Z" fill="#f7f4ee" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="180" cy="128" r="8" fill="#111"/>
+  <path d="M177 50h6c14 0 25-11 25-25S197 0 183 0h-6c-14 0-25 11-25 25 0 8 4 16 10 20" transform="translate(0 7)" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 44l14-28M320 71l25-13M45 57l-21-17M315 103l31-2" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+</svg>
